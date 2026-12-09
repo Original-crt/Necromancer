@@ -1,0 +1,31 @@
+# Godot
+.godot/
+.import/
+export.cfg
+export_credentials.cfg
+
+# .NET
+bin/
+obj/
+*.user
+.vs/
+.vscode/
+
+# Builds
+build/
+dist/
+
+# Local Godot editor data
+editor/
+export_templates/
+feature_profiles/
+script_templates/
+text_editor_themes/
+
+# Python
+__pycache__/
+
+# Misc
+*.tmp
+shots/
+balance.json
